@@ -1,10 +1,9 @@
-python-telegram-bot>=21
-faster-whisper
-yt-dlp
-edge-tts
+gradio>=5.0
+spaces
+numpy<2.3
 onnxruntime
 huggingface_hub
-opencv-python-headless
-numpy
-pillow
-requests
+misaki[en]
+phonemizer-fork
+voxcpm
+soundfile
