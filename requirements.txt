@@ -1,0 +1,10 @@
+python-telegram-bot>=21
+faster-whisper
+yt-dlp
+edge-tts
+onnxruntime
+huggingface_hub
+opencv-python-headless
+numpy
+pillow
+requests
